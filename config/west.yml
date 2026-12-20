@@ -20,6 +20,8 @@ manifest:
       url-base: https://github.com/rloutier
     - name: rschenk
       url-base: https://github.com/rschenk
+    - name: agedusilicium
+      url-base: https://github.com/agedusilicium/
 
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
@@ -81,5 +83,10 @@ manifest:
       remote: rschenk
       revision: 34ca1fc7dc6991475b0c20f2c8361598e7aaeaca
 
+      # A fork of the official Splitkb Halcyon repository with my Halcyon Elora board config
+    - name: zmk-halcyon-config
+      remote: agedusilicium
+      revision: main
+      path: modules/
   self:
     path: config
